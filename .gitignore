@@ -1,0 +1,38 @@
+# 模型文件
+*.pth
+*.pt
+*.ckpt
+*.bin
+*.h5
+*.onnx
+*.pb
+*.pkl
+*.out
+*.png
+log.txt
+
+# 日志文件和目录
+final_log/               # 常见于 TensorBoard
+*.log
+log/
+*_log/
+*_results/
+experiments/
+results/
+
+# 缓存和临时文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.cache/
+.ipynb_checkpoints/
+
+# 虚拟环境（可选）
+venv/
+env/
+.venv/
+
+# 操作系统生成的文件（可选）
+.DS_Store
+Thumbs.db
