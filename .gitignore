@@ -19,6 +19,7 @@ log/
 *_results/
 experiments/
 results/
+model_demand_designed_by_doubao.py
 
 # 缓存和临时文件
 __pycache__/
